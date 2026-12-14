@@ -225,7 +225,7 @@ User Account Control (UAC) is an enhanced security feature in Windows. UAC is ac
 Example, for Microsoft Dynamics GP (English), enter the following command.
 
 ```cmd
-Msiexec /p MicrosoftDynamicsGP18-KB5054790-ENU.msp /l\*v C:\\MSPErrorlog.txt
+Msiexec /p MicrosoftDynamicsGP18-KB5065102-ENU.msp /l\*v C:\\MSPErrorlog.txt
 ```
 
 If you want the user to install updates and service packs without having administrative privileges on the local computer, you can change permissions for the folder where Microsoft Dynamics GP is installed. Be aware that doing this makes your computer less secure.
