@@ -496,7 +496,7 @@ The TP-1015.3-V Basic amount increases by the index factor and is usually revise
 
 The deduction for Employment income has been increased to \$1,495 formerly \$1,450. 
 
-Place Quebec Threshold screenshot here***
+![Quebec thresholds](media/Quebec-thresholds.png)
 
 #### Saskatchewan 
 
