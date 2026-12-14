@@ -7,7 +7,7 @@ manager: jswymer
 ms.topic: article
 ms.reviewer: jswymer
 ms.author: aeckman
-ms.date: 12/11/2026
+ms.date: 12/14/2026
 ---
 
 # Canadian Payroll 2026 Year-end Update & 2027 Tax Update
@@ -56,8 +56,8 @@ RL-1 -XML and form changes
 T4  - XML and form changes
 T4A - XML changes 
 
-- Software Development Number for XML - RQ-25-01-120
-- RL-1 Slip Authorization number - FS2501061 (enter this in the Payroll T4/R1 Print window)  
+- Software Development Number for XML - RQ-26-01-150
+- RL-1 Slip Authorization number - FS2601189 (enter this in the Payroll T4/R1 Print window)  
 
 #### Installation notes
 
@@ -291,30 +291,55 @@ This chapter lists changes to federal, provincial, and territorial tax rates for
 
 Contribution rates for both employers and employees for 2027 is 5.75%. The following changes are in effect for CPP:
 
-- The maximum pensionable earnings amount will be updated to \$76,700, from \$74,600
+- The maximum pensionable earnings amount will be updated to \$76,700, from \$74,600.
 
 - The basic exemption remains unchanged at \$3,500.
 
 - The maximum contribution amount for the year increases to \$4,209.00, from \$4,230.45.
 
+
+#### CPP2
+
+The second additional CPP Contribution (CPP2) applies to earnings above the maximum pensionable earnings.  The following changes are in effect for CPP2: 
+
+- The additional maximum pensionable earnings amount is updated to \$87,000, from \$85,000.
+
+- The CPPs contribution rate for both employers and employees remains at 4.0%.
+
+- The maximum CPP2 contribution amount for the year increases to \$428, from \$416.
+
+
+#### QPP
+
+Contribution rates for both employers and employees for 2027 is 6.30% (Base rate of 5.30% plus first additional rate of 1%).  The following changes are in effect for QPP:
+
+- The maximum pensionable earnings amount is updated to $76,700, from $74,600.
+
+- The basic exception remains unchanged at $3500.
+
+- The maximum employee contribution amount for the year increases to \$4611.60, from \$4,479.30.
+
+#### QPP2
+
+- The additional maximum pensionable earnings amount is updated to \$87,400, from \$85,000.
+
+- The QPP2 contribution rate for both employers and employees remains at 4%.
+
+- The maximum QPP2 contribution amount for the year increases to \$428, from \$416.
+
+- The QPP Max Contribution amount for the year changes to \$10,700.
+
 > [!NOTE]
-> - Changes to CPP/QPP effective Jan 1, 2024, remains for the 2026 year.
+> - Changes to CPP/QPP effective Jan 1, 2024, remains for the 2027 year.
 > - Effectively, there is an additional CPP/QPP tax calculation (CPP2/QPP2 is an additional calculation once the initial Annual maximum is reached. It then has a separate maximum to end any CPP/QPP calculation)  
 > - As part of this, we need to track the additional tax withholding and display it in the same places as the original CPP/QPP.
 > - **No new codes need to be set up for this**
 
-#### CPP2
-
-CPP2 is the additional CPP contribution calculated on earnings above the YMPE, up to the Year’s Additional Maximum Pensionable Earnings (YAMPE).
-For 2027:
-- CPP2: 4.0% rate, with a YAMPE of $87,400, covering the $10,700 of additional pensionable earnings and a maximum annual contribution of $428.0011
-
-
 #### EI for non-Quebec employees
 
-- The EI Maximum Annual Insurable Earnings amount increases to \$70,800, from \$68,900
+- The EI Maximum Annual Insurable Earnings amount increases to \$70,800, from \$68,900.
 
-- The EI premium amount is 1.64%. The EI maximum annual premium amount will be \$1,161.12 from \$1,123.07 
+- The EI premium amount is 1.64%. The EI maximum annual premium amount will be \$1,161.12 from \$1,123.07. 
 
 - The EI Employer Premium Rate amount is 2.296%. The employer EI premium is set using the Employer EI Factor field in the Payroll Employer Number Setup – Canada window (Tools \>\> Setup \>\> Payroll-Canada \>\> Employer). This factor must be set to 1.4 to meet the official EI Employer Premium.
 
@@ -366,9 +391,9 @@ The explanation of the Cumulative Averaging convention is the best resource.
 
 - The Premium Rate amount is 0.430%.
 
-- The Max Premium is \$442.90 from \$442.90.
+- The Max Premium is \$455.8 from \$442.90.
 
-- The Employer Premium Rate is 0.602%. The maximum employer amount is \$620.06 from \$620.06.
+- The Employer Premium Rate is 0.602%. The maximum employer amount is \$638.12 from \$620.06.
 
 ### Federal tax rates and income thresholds
 
@@ -465,11 +490,13 @@ The following provinces and territories have tax changes for 2027.
 
 #### Quebec
 
-The TP-1015.3-V Basic amount increases by the index factor and is usually revised to \$18,952 (formerly \$18,571). The system rounds this calculation to the nearest \$5.00
+The TP-1015.3-V Basic amount increases by the index factor and is usually revised to \$19,549 (formerly \$18,952). The system rounds this calculation to the nearest \$5.00
 
 #### Variable H – Deduction for employment income
 
-The deduction for Employment income has been increased to \$1,450 formerly \$1,420. 
+The deduction for Employment income has been increased to \$1,495 formerly \$1,450. 
+
+Place Quebec Threshold screenshot here***
 
 #### Saskatchewan 
 
@@ -500,7 +527,7 @@ The personal tax credit amounts specified in the P_CPY_Control table will be upd
 
 - The federal Basic Personal amount = \$16,879
 
-- Quebec TP-105.3-V Base amount = \$18,952
+- Quebec TP-105.3-V Base amount = \$19,549
 
 - Alberta basic personal amount = \$23,225
 
@@ -545,5 +572,6 @@ The following table shows how Index Factors as specified in the Tax Credit Index
 | Nunavut                   | 1.026                 | 1.020                 |
 | Ontario                   | 1.021                 | 1.019                 |
 | Prince Edward Island      | 1.000                 | 1.000                 |
+| Quebec                    |1.0315                 |1.0205
 | Saskatchewan              | 1.026                 | 1.020                 |
 | Yukon                     | 1.026                 | 1.020                 |
